@@ -1,13 +1,11 @@
 do $$
 begin
 
-    -- Удаление объектов для повторного создания
 
     drop table if exists fact_purchases cascade;
     drop sequence if exists seq_fact_purchases cascade;
 
 
-    -- Формирование таблицы фактов закупки
 
     create sequence seq_fact_purchases;
     comment on sequence seq_fact_purchases is 'Последовательность для формирования идентификаторов закупок';
